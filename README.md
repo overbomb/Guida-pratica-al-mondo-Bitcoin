@@ -23,6 +23,6 @@ Clicca qui per andare alla [GUIDA](GUIDA.md)
 
 Per uno spazio di approfondimento condiviso https://t.me/+2LKZxQxxw5YzNTQ0
 
-
-Per supportare puoi farlo con una donazione bitcoin all'indirizzo bc1quclsyn5yzrf65hd2npttea3ty2crg88atcr7qf oppure scrivendomi all'indirizzo mail robeg@tutamail.com.
+ 
+Per supportare puoi farlo con una donazione bitcoin all'indirizzo   *bc1quclsyn5yzrf65hd2npttea3ty2crg88atcr7qf*   oppure scrivendomi all'indirizzo mail robeg@tutamail.com.
 
